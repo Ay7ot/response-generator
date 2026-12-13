@@ -21,6 +21,9 @@
     "slick-carousel": "^1.8.1",
     "xlsx": "^0.18.5"
   },
+  "overrides": {
+    "unzipper": "0.12.5"
+  },
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^18",
